@@ -1,0 +1,98 @@
+.page {
+  min-height: 100vh;
+  background: #0f172a;
+  color: white;
+  padding: 30px;
+  font-family: system-ui;
+}
+
+.title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+
+/* SECTION TITLES */
+.section {
+  font-size: 14px;
+  color: #a5b4fc;
+  margin: 20px 0 10px;
+  text-transform: uppercase;
+}
+
+/* LABELS */
+label {
+  display: block;
+  font-size: 13px;
+  color: #cbd5e1;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(0,0,0,0.25);
+  color: white;
+  outline: none;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.start {
+  flex: 1;
+  padding: 10px;
+  background: #6366f1;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+.stop {
+  flex: 1;
+  padding: 10px;
+  background: #ef4444;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+/* STATUS */
+.status {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* CHART AREA */
+.chart {
+  height: 500px;
+}
